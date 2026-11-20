@@ -80,5 +80,3 @@ Desenvolvedor Full Stack focado em criar produtos web e mobile de ponta a ponta,
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/dhz_nxs/)
 
 <br>
-
-<sub>🎮 Também já desenvolvi jogos por hobby — [Odisseia Interestelar](https://www.mediafire.com/file/21ognsg3exlbdrd/Odisseia.zip/file)</sub>
