@@ -11,7 +11,7 @@ Desenvolvedor Full Stack focado em criar produtos web e mobile de ponta a ponta,
 
 ## 💼 Experiência
 
-**Desenvolvedor Front-end · [Infinity Solutions App](https://infinitysolutionsapp.com/)**
+**Desenvolvedor Full-Stack · [Infinity Solutions App](https://infinitysolutionsapp.com/)**
 `Agosto 2024 — atual`
 - Desenvolvimento de sistemas web com React, JavaScript e TypeScript
 - Desenvolvimento de aplicativos mobile com React Native
