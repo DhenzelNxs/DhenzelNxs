@@ -2,13 +2,6 @@
   <a href="https://dhenzel-lima-portfolio.vercel.app/"><img src="https://dhenzel-lima-portfolio.vercel.app/api/readme?v=3" width="820" alt="Dhenzel Lima Ribeiro — Fullstack Developer. Contribuições dos últimos 12 meses, repositórios públicos, as linguagens mais usadas em órbita, a atividade das últimas 52 semanas e quatro projetos em destaque: envaccord, pulsechat, planner e MovieQuery-App."></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/DhenzelNxs/envaccord"><img src="https://img.shields.io/badge/envaccord-20244a?style=flat-square&labelColor=0d1117" alt="Repositório do envaccord"></a>
-  <a href="https://github.com/DhenzelNxs/pulsechat"><img src="https://img.shields.io/badge/pulsechat-20244a?style=flat-square&labelColor=0d1117" alt="Repositório do pulsechat"></a>
-  <a href="https://github.com/DhenzelNxs/planner"><img src="https://img.shields.io/badge/planner-20244a?style=flat-square&labelColor=0d1117" alt="Repositório do planner"></a>
-  <a href="https://github.com/DhenzelNxs/MovieQuery-App"><img src="https://img.shields.io/badge/MovieQuery--App-20244a?style=flat-square&labelColor=0d1117" alt="Repositório do MovieQuery-App"></a>
-</p>
-
 <br>
 
 ## 💼 Experiência
